@@ -51,7 +51,7 @@ const searchProducts = async (req, res) => {
         if (!keyword || typeof keyword !== 'string') {
             return res.status(400).json({
                 success: false,
-                message: 'You must enter a product. Characters only.'
+                message: 'You must enter a product. characters only.'
             });
         }
 
