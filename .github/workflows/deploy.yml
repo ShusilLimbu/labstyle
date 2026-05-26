@@ -4,12 +4,12 @@ on:
   push:
     branches:
       - main
-  workflow_dispatch:
-    inputs:
-      environment:
-        description: "Environment name"
-        required: true
-        default: "production"
+  # workflow_dispatch:
+  #   inputs:
+  #     environment:
+  #       description: "Environment name"
+  #       required: true
+  #       default: "production"
 
 jobs:
   test:
