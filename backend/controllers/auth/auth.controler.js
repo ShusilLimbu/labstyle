@@ -47,7 +47,7 @@ const loginUser = async (req, res) => {
     if (!checkUser)
       return res.json({
         success: false,
-        message: "The user does not exist! Please register.",
+        message: "The user does not exist! please register.",
       });
 
     const checkPasswordMatch = await bcrypt.compare(
@@ -140,7 +140,7 @@ const forgotPassword = async (req, res) => {
 
     const resetUrl = `${process.env.CLIENT_URL || "http://localhost:5173"}/auth/reset-password?token=${resetToken}`;
 
-    const message = `You are receiving this email because you (or someone else) has requested the reset of a password. Please visit the following link to complete the process: \n\n ${resetUrl}`;
+    const message = `You are receiving this Email because you (or someone else) has requested the reset of a password. Please visit the following link to complete the process: \n\n ${resetUrl}`;
 
     try {
       await sendEmail({
