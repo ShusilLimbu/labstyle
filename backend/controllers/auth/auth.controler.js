@@ -13,7 +13,7 @@ const registerUser = async (req, res) => {
       return res.json({
         success: false,
         message:
-          "The email is already registered in our system! Please try again.",
+          "The Email is already registered in our system! Please try again.",
       });
 
     const checkUserName = await User.findOne({ userName });
