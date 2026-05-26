@@ -58,10 +58,10 @@ const searchProducts = async (req, res) => {
         // Convert keyword to lowercase for case-insensitive search
         const lowerKeyword = keyword.toLowerCase();
 
-        // 1️⃣ Fetch all products from database
+        // Fetch all products from database
         const allProducts = await Product.find();
 
-        // 2️⃣ Linear search: manually check each product
+        // Linear search: manually check each product
         const searchResults = [];
         for (let i = 0; i < allProducts.length; i++) {
             const product = allProducts[i];
@@ -77,7 +77,7 @@ const searchProducts = async (req, res) => {
             }
         }
 
-        // 3️⃣ Return results
+        // Return results
         res.status(200).json({
             success: true,
             data: searchResults
